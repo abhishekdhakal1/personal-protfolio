@@ -1,0 +1,174 @@
+{
+  "source": {
+    "github": "https://github.com/abhishekdhakal1",
+    "profileApi": "https://api.github.com/users/abhishekdhakal1",
+    "readme": "https://raw.githubusercontent.com/abhishekdhakal1/abhishekdhakal1/HEAD/README.md",
+    "fetchedAt": "2026-12-29"
+  },
+  "profile": {
+    "name": "Abhishek Dhakal",
+    "handle": "abhishekdhakal1",
+    "title": "Electronics & Communication Engineer · Full-Stack Developer",
+    "bio": "Electronics, Communication & Information Engineering student and full-stack developer based in Kathmandu, Nepal. I build fast, thoughtful web products — and connect them to the physical world through embedded systems and IoT.",
+    "githubBio": "ECE Student | MERN | Nepal",
+    "location": "Kathmandu, Nepal",
+    "email": "abhishekdhakal1826@gmail.com",
+    "phone": "+977 9824230483",
+    "website": "https://www.abhishekdhakal1.com.np/",
+    "profileImage": "/avatar-abhishek.jpg",
+    "avatarRemote": "https://avatars.githubusercontent.com/u/117738971?v=4",
+    "socialLinks": {
+      "github": "https://github.com/abhishekdhakal1",
+      "linkedin": "https://linkedin.com/in/abhishekdhakal1",
+      "instagram": "https://instagram.com/abhishek_dhakal__",
+      "facebook": "https://facebook.com/avishekdhakal.26",
+      "email": "mailto:abhishekdhakal1826@gmail.com"
+    },
+    "motto": "Building at the intersection of Electronics & Software.",
+    "stats": {
+      "publicRepos": 24,
+      "followers": 25,
+      "languages": 8,
+      "domains": 5,
+      "yearsBuilding": 3,
+      "technicalSkills": 40
+    },
+    "education": {
+      "institute": "Tribhuvan University, IOE",
+      "degree": "B.E. Electronics, Communication & Information Engineering",
+      "duration": "2021 — 2025",
+      "note": "Focused on embedded systems, digital electronics, signal processing, and full-stack development."
+    },
+    "focus": [
+      "Deep Learning & neural networks",
+      "Generative AI for web applications",
+      "System design & architecture",
+      "Performance optimization"
+    ]
+  },
+  "skillGroups": [
+    {
+      "category": "Languages",
+      "index": "01",
+      "items": ["C", "C++", "Python", "JavaScript", "TypeScript", "HTML", "CSS", "Java"]
+    },
+    {
+      "category": "Frontend",
+      "index": "02",
+      "items": ["React", "Next.js", "Vue.js", "Tailwind CSS", "Bootstrap", "Material UI", "Redux", "Vite"]
+    },
+    {
+      "category": "Backend",
+      "index": "03",
+      "items": ["Node.js", "Express", "MongoDB", "PostgreSQL", "MySQL", "Redis", "GraphQL", "FastAPI"]
+    },
+    {
+      "category": "Cloud & DevOps",
+      "index": "04",
+      "items": ["AWS", "Docker", "Kubernetes", "Linux", "Git", "GitHub", "Nginx", "Vercel"]
+    },
+    {
+      "category": "Electronics & IoT",
+      "index": "05",
+      "items": ["Arduino", "ESP32", "Raspberry Pi", "MATLAB", "AutoCAD", "MQTT", "TensorFlow Lite"]
+    }
+  ],
+  "repositories": [
+    {
+      "id": "roadscanai",
+      "repo": "roadscanai",
+      "title": "RoadScanAI",
+      "mark": "RS",
+      "description": "An end-to-end pothole detection and GPS mapping system. An ESP32-S3 camera classifies road damage on-device with a quantized MobileNetV2 model, while a FastAPI backend clusters detections and streams them to a live Leaflet dashboard.",
+      "language": "C / Python",
+      "stack": ["ESP32-S3", "TensorFlow Lite", "FastAPI", "PostgreSQL", "React", "Leaflet"],
+      "category": "IoT × AI",
+      "year": "2026",
+      "githubUrl": "https://github.com/abhishekdhakal1/roadscanai",
+      "demoUrl": "https://pothole-dashboard-five.vercel.app",
+      "featured": true,
+      "tone": "terracotta",
+      "dbCategory": "IoT"
+    },
+    {
+      "id": "devpulse",
+      "repo": "devpulse",
+      "title": "DevPulse",
+      "mark": "DP",
+      "description": "A full-stack developer dashboard that brings trending GitHub repositories and top Hacker News stories into one focused, searchable feed with persistent bookmarks and a resilient cached API layer.",
+      "language": "JavaScript",
+      "stack": ["React 19", "Vite", "Tailwind CSS", "Express 5"],
+      "category": "Web App",
+      "year": "2026",
+      "githubUrl": "https://github.com/abhishekdhakal1/devpulse",
+      "demoUrl": "",
+      "featured": true,
+      "tone": "peach",
+      "dbCategory": "Web"
+    },
+    {
+      "id": "personal-protfolio",
+      "repo": "personal-protfolio",
+      "title": "Personal Portfolio",
+      "mark": "AP",
+      "description": "A full-stack portfolio with an admin dashboard for projects, skills, and messages — React and Vite on the front, Express and MongoDB behind, with JWT auth and image uploads.",
+      "language": "TypeScript",
+      "stack": ["React", "Vite", "Express", "MongoDB", "JWT"],
+      "category": "Full-stack",
+      "year": "2025—26",
+      "githubUrl": "https://github.com/abhishekdhakal1/personal-protfolio",
+      "demoUrl": "https://www.abhishekdhakal1.com.np/",
+      "featured": true,
+      "tone": "ink",
+      "dbCategory": "Web"
+    },
+    {
+      "id": "task-manager-django",
+      "repo": "task-manager-django",
+      "title": "Task Manager",
+      "mark": "TM",
+      "description": "A Django task manager with complete CRUD, authentication, priority and status filtering, pagination, overdue detection, and per-user task isolation.",
+      "language": "Python / Django",
+      "stack": ["Django", "Bootstrap 5", "SQLite"],
+      "category": "Web App",
+      "year": "2026",
+      "githubUrl": "https://github.com/abhishekdhakal1/task-manager-django",
+      "demoUrl": "https://alintm4.pythonanywhere.com/",
+      "featured": false,
+      "tone": "clay",
+      "dbCategory": "Web"
+    },
+    {
+      "id": "issue-resolver-api",
+      "repo": "issue-resolver-api",
+      "title": "Issue Resolver API",
+      "mark": "IR",
+      "description": "Backend services for a campus issue-resolution platform, letting students raise problems and track them through to resolution.",
+      "language": "JavaScript",
+      "stack": ["Node.js", "Express", "MongoDB", "REST"],
+      "category": "API",
+      "year": "2024—26",
+      "githubUrl": "https://github.com/abhishekdhakal1/issue-resolver-api",
+      "demoUrl": "",
+      "featured": false,
+      "tone": "ink",
+      "dbCategory": "Web"
+    },
+    {
+      "id": "dsap",
+      "repo": "dsap",
+      "title": "DSAP Lab",
+      "mark": "DS",
+      "description": "Digital Signal Analysis and Processing lab exercises in Python — periodic and non-periodic signals, energy and power analysis, with generated figures for every experiment.",
+      "language": "Python",
+      "stack": ["Python", "NumPy", "Matplotlib", "Signal Processing"],
+      "category": "Signals & DSP",
+      "year": "2026",
+      "githubUrl": "https://github.com/abhishekdhakal1/dsap",
+      "demoUrl": "",
+      "featured": false,
+      "tone": "sand",
+      "dbCategory": "Other"
+    }
+  ]
+}
