@@ -1,3 +1,5 @@
+import { useState } from "react";
+import { Arcade } from "@/components/arcade/Arcade";
 import { useSmoothScroll } from "../lib/smooth-scroll";
 import { SiteHeader } from "./SiteHeader";
 import { Hero } from "./Hero";
@@ -10,6 +12,7 @@ import { ScrollProgress } from "./ScrollProgress";
 
 export function PortfolioPage() {
   useSmoothScroll();
+  const [arcadeOpen, setArcadeOpen] = useState(false);
 
   return (
     <div className="relative min-h-screen bg-background text-foreground">
@@ -27,7 +30,7 @@ export function PortfolioPage() {
 
       <div className="relative z-10">
         <ScrollProgress />
-        <SiteHeader />
+        <SiteHeader onOpenPlayground={() => setArcadeOpen(true)} />
         <main id="top">
           <Hero />
           <About />
@@ -37,6 +40,8 @@ export function PortfolioPage() {
         </main>
         <SiteFooter />
       </div>
+
+      <Arcade open={arcadeOpen} onOpenChange={setArcadeOpen} />
     </div>
   );
 }

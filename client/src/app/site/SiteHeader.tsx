@@ -41,7 +41,7 @@ function useActiveSection() {
   return active;
 }
 
-export function SiteHeader() {
+export function SiteHeader({ onOpenPlayground }: { onOpenPlayground: () => void }) {
   const [scrolled, setScrolled] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
   const active = useActiveSection();
@@ -71,6 +71,13 @@ export function SiteHeader() {
     const wasOpen = menuOpen;
     setMenuOpen(false);
     window.setTimeout(() => scrollToSection(`#${id}`), wasOpen ? 80 : 0);
+  };
+
+  // Closing the menu restarts Lenis, so the arcade has to open (and stop it) afterwards.
+  const openPlayground = () => {
+    const wasOpen = menuOpen;
+    setMenuOpen(false);
+    window.setTimeout(onOpenPlayground, wasOpen ? 80 : 0);
   };
 
   const handleBrand = (event: React.MouseEvent<HTMLAnchorElement>) => {
@@ -125,6 +132,15 @@ export function SiteHeader() {
                 </a>
               );
             })}
+            <button
+              type="button"
+              onClick={openPlayground}
+              aria-haspopup="dialog"
+              className="group relative cursor-pointer text-[13px] font-medium text-muted-foreground transition-colors duration-200 hover:text-foreground-strong"
+            >
+              Playground
+              <span className="absolute -bottom-1.5 left-0 h-px w-full origin-left scale-x-0 bg-primary transition-transform duration-300 group-hover:scale-x-100" />
+            </button>
           </nav>
 
           <div className="flex items-center gap-4">
@@ -156,7 +172,8 @@ export function SiteHeader() {
         {menuOpen && (
           <motion.div
             id="mobile-navigation"
-            className="fixed inset-0 z-40 flex flex-col bg-background/97 px-6 pb-10 pt-28 backdrop-blur-2xl md:hidden"
+            data-lenis-prevent
+            className="fixed inset-0 z-40 flex flex-col overflow-y-auto overscroll-contain bg-background/97 px-6 pb-10 pt-28 backdrop-blur-2xl md:hidden"
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
@@ -182,6 +199,24 @@ export function SiteHeader() {
                   </span>
                 </motion.a>
               ))}
+              <motion.button
+                type="button"
+                onClick={openPlayground}
+                aria-haspopup="dialog"
+                className="flex w-full cursor-pointer items-baseline justify-between border-b border-border py-5 text-left font-display text-4xl font-semibold tracking-[-0.04em] text-foreground-strong transition-colors hover:text-primary"
+                initial={{ opacity: 0, y: 18 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{
+                  duration: 0.45,
+                  delay: 0.06 + NAV_LINKS.length * 0.06,
+                  ease: EASE,
+                }}
+              >
+                Playground
+                <span className="font-mono text-xs font-normal tracking-[0.16em] text-faint">
+                  0{NAV_LINKS.length + 1}
+                </span>
+              </motion.button>
             </nav>
 
             <motion.div

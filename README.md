@@ -10,6 +10,7 @@ A production-ready, full-stack personal portfolio built with React (Vite) and No
 - **Design system** — warm-dark poster palette with a warm-paper light variant, documented in `DESIGN_SPEC.md`
 - **GitHub-sourced content** — bio, skills, and repositories snapshot in `client/src/content/github-content.json`
 - **Motion** — Lenis smooth scrolling, staggered hero intro, scroll-linked parallax and reveals, subtle hover interactions, reduced-motion support
+- **Arcade folder** — a desktop-style window with four small games, an algorithm visualizer, a terminal, a 3D CAD viewer, and a mobile app demo; toggle it with `Ctrl+K` or `~`
 - **Admin dashboard** — protected React UI at `/admin` to CRUD every section
 - **Contact form** — submissions saved in MongoDB, viewable from admin
 - **Light / Dark mode** — persisted in `localStorage`
@@ -36,6 +37,8 @@ personal-portfolio/
 │   │   │   ├── lib/          # smooth-scroll.tsx (Lenis)
 │   │   │   ├── pages/        # AdminLoginPage, AdminPage
 │   │   │   └── App.tsx
+│   │   ├── components/
+│   │   │   └── arcade/       # Desktop-folder window, games/, and apps/
 │   │   ├── content/          # github-content.json, portfolio-data.ts
 │   │   ├── styles/           # theme.css, index.css, tailwind.css, fonts.css
 │   │   ├── utils/

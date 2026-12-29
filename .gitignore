@@ -34,3 +34,7 @@ Thumbs.db
 *.local
 dist-ssr/
 
+# AI Agent & Local Copilot Workflows
+.github/agents/
+*.agent.md
+
