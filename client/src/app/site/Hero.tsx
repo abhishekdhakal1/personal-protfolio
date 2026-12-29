@@ -79,7 +79,10 @@ export function Hero() {
             Kathmandu, Nepal · Open to work
           </motion.p>
 
-          <h1 className="display-xl mt-7 text-foreground-strong">
+          <h1
+            className="display-xl mt-7 text-foreground-strong"
+            aria-label="Building at the intersection of hardware and software."
+          >
             {HEADLINE.map((line, index) => (
               <span
                 key={line.text}

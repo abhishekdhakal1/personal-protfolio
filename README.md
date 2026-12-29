@@ -6,7 +6,10 @@ A production-ready, full-stack personal portfolio built with React (Vite) and No
 
 ## Features
 
-- **Dynamic portfolio** — all content (profile, projects, skills, experience) managed via admin dashboard
+- **Minimal single-page portfolio** — Hero collage, About, selected GitHub work, Toolkit, and Contact on one smooth-scrolling page
+- **Design system** — warm-dark poster palette with a warm-paper light variant, documented in `DESIGN_SPEC.md`
+- **GitHub-sourced content** — bio, skills, and repositories snapshot in `client/src/content/github-content.json`
+- **Motion** — Lenis smooth scrolling, staggered hero intro, scroll-linked parallax and reveals, subtle hover interactions, reduced-motion support
 - **Admin dashboard** — protected React UI at `/admin` to CRUD every section
 - **Contact form** — submissions saved in MongoDB, viewable from admin
 - **Light / Dark mode** — persisted in `localStorage`
@@ -22,15 +25,21 @@ A production-ready, full-stack personal portfolio built with React (Vite) and No
 ```
 personal-portfolio/
 ├── client/                 # React + Vite frontend (deploy to Vercel)
+│   ├── public/
+│   │   ├── avatar-abhishek.jpg
+│   │   └── favicon.svg
 │   ├── src/
 │   │   ├── app/
-│   │   │   ├── components/ # Navbar, Hero, About, Skills, Projects, Experience, Contact, Footer
-│   │   │   ├── contexts/   # theme-context.tsx
-│   │   │   ├── pages/      # HomePage, AdminLoginPage, AdminPage
+│   │   │   ├── site/         # PortfolioPage, SiteHeader, Hero, About, Work, Toolkit, Contact, SiteFooter, Intro, Reveal, ScrollProgress
+│   │   │   ├── components/   # theme-toggle.tsx
+│   │   │   ├── contexts/     # theme-context.tsx
+│   │   │   ├── lib/          # smooth-scroll.tsx (Lenis)
+│   │   │   ├── pages/        # AdminLoginPage, AdminPage
 │   │   │   └── App.tsx
-│   │   ├── styles/         # theme.css, index.css, tailwind.css, fonts.css
+│   │   ├── content/          # github-content.json, portfolio-data.ts
+│   │   ├── styles/           # theme.css, index.css, tailwind.css, fonts.css
 │   │   ├── utils/
-│   │   │   └── api.ts      # Axios instance + endpoint map
+│   │   │   └── api.ts        # Axios instance + endpoint map
 │   │   └── main.tsx
 │   ├── .env.example
 │   ├── .gitignore
@@ -44,19 +53,10 @@ personal-portfolio/
 │   │   └── db.js           # MongoDB connection setup
 │   ├── middleware/
 │   │   └── auth.js
-│   ├── models/
-│   │   ├── Experience.js
-│   │   ├── Message.js
-│   │   ├── Profile.js
-│   │   ├── Project.js
-│   │   └── Skill.js
-│   ├── routes/
-│   │   ├── auth.js
-│   │   ├── experience.js
-│   │   ├── messages.js
-│   │   ├── profile.js
-│   │   ├── projects.js
-│   │   └── skills.js
+│   ├── models/             # Experience, Message, Profile, Project, Skill
+│   ├── routes/             # auth, experience, messages, profile, projects, skills
+│   ├── scripts/
+│   │   └── seed-github.js  # Seed MongoDB from the GitHub content snapshot
 │   ├── uploads/
 │   │   └── .gitkeep
 │   ├── .env.example
@@ -65,6 +65,8 @@ personal-portfolio/
 │   └── server.js
 │
 ├── .gitignore
+├── AGENT.md                # Design & animation guidelines
+├── DESIGN_SPEC.md          # Palette, typography, layout, and motion spec
 ├── package.json
 └── README.md
 ```
@@ -130,6 +132,7 @@ CLIENT_URL=http://localhost:5173
 | `npm run dev` | Start both frontend and backend |
 | `npm run client` | Start frontend only (port 5173) |
 | `npm run server` | Start backend only (port 5000) |
+| `npm run seed` | Seed MongoDB profile, skills, and repositories from the GitHub snapshot |
 | `npm run build` | Build frontend for production |
 
 ---
@@ -210,7 +213,7 @@ From the dashboard you can manage: **Profile · Projects · Skills · Experience
 
 | Layer | Technology |
 |-------|------------|
-| Frontend | React 18, Vite, TypeScript, Tailwind CSS v4, Framer Motion |
+| Frontend | React 18, Vite, TypeScript, Tailwind CSS v4, Framer Motion, Lenis, React Router |
 | Backend | Node.js, Express, MongoDB, Mongoose |
 | Auth | JWT, bcryptjs |
 | Uploads | Multer |
