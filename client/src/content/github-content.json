@@ -155,20 +155,36 @@
       "dbCategory": "Web"
     },
     {
-      "id": "dsap",
-      "repo": "dsap",
-      "title": "DSAP Lab",
-      "mark": "DS",
-      "description": "Digital Signal Analysis and Processing lab exercises in Python — periodic and non-periodic signals, energy and power analysis, with generated figures for every experiment.",
-      "language": "Python",
-      "stack": ["Python", "NumPy", "Matplotlib", "Signal Processing"],
-      "category": "Signals & DSP",
+      "id": "pocket-cricket",
+      "repo": "pocket-cricket",
+      "title": "Pocket Cricket",
+      "mark": "PC",
+      "description": "A cricket scoring and stats companion app — live ball-by-ball scoring, match summaries, and player statistics for casual and local league games.",
+      "language": "TypeScript",
+      "stack": ["React", "Node.js", "Express", "MongoDB"],
+      "category": "Web App",
       "year": "2026",
-      "githubUrl": "https://github.com/abhishekdhakal1/dsap",
+      "githubUrl": "https://github.com/abhishekdhakal1/pocket-cricket",
       "demoUrl": "",
       "featured": false,
       "tone": "sand",
-      "dbCategory": "Other"
+      "dbCategory": "Web"
+    },
+    {
+      "id": "shopverse",
+      "repo": "shopverse",
+      "title": "Shopverse",
+      "mark": "SV",
+      "description": "A full-stack e-commerce platform with product catalog, cart and checkout flows, and an admin dashboard for managing inventory and orders.",
+      "language": "JavaScript",
+      "stack": ["React", "Express", "MongoDB", "Stripe"],
+      "category": "E-commerce",
+      "year": "2026",
+      "githubUrl": "https://github.com/abhishekdhakal1/shopverse",
+      "demoUrl": "",
+      "featured": false,
+      "tone": "clay",
+      "dbCategory": "Web"
     }
   ]
 }

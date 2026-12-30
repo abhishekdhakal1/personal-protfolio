@@ -37,4 +37,6 @@ dist-ssr/
 # AI Agent & Local Copilot Workflows
 .github/agents/
 *.agent.md
+AGENT.md
+opencode.jsonc
 
